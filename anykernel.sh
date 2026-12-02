@@ -17,7 +17,7 @@ device.name2=aliothin
 device.name3=
 device.name4=
 device.name5=
-supported.versions=13.0-16.0
+supported.versions=16.0-17.0
 '; } # end properties
 
 # shell variables
