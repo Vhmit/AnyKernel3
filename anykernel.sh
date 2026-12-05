@@ -4,7 +4,7 @@
 ## AnyKernel setup
 # begin properties
 properties() { '
-kernel.string=Mimir Kernel
+kernel.string=Magictime Kernel
 kernel.made=Vhmit
 kernel.version=4.19.325
 do.devicecheck=1
